@@ -38,8 +38,8 @@
 ### الطريقة أ — السكريبت الجاهز (Ubuntu/Debian) — الأسهل
 
 ```bash
-git clone https://github.com/yousse7f10-tech/claude-self-hosted-runner.git
-cd claude-self-hosted-runner
+git clone https://github.com/yousse7f10-tech/ai.git
+cd ai
 sudo bash setup.sh
 ```
 
