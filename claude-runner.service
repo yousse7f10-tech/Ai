@@ -1,0 +1,18 @@
+[Unit]
+Description=Claude Code self-hosted runner
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+# Change User= if you do not want to run as root.
+# The chosen user must be able to read the secret file
+# and write to the base directory below.
+User=root
+Environment=HOME=/root
+ExecStart=/root/.local/bin/claude self-hosted-runner --environment-secret-file /etc/claude/environment-secret --base-dir /var/lib/claude-runner
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

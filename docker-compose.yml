@@ -1,0 +1,16 @@
+services:
+  claude-runner:
+    build: .
+    container_name: claude-runner
+    restart: unless-stopped
+    secrets:
+      - environment-secret
+    volumes:
+      - runner-workspace:/workspace
+
+volumes:
+  runner-workspace:
+
+secrets:
+  environment-secret:
+    file: ./environment-secret

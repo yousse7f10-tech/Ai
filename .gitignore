@@ -1,0 +1,6 @@
+# never commit secrets
+environment-secret
+*.secret
+
+# guided-setup cheat sheet (may contain local paths)
+runner-setup/
